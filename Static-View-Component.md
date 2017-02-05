@@ -5,7 +5,7 @@ do the following before adding the Static View
 
 ## Add a Static View to your Analysis
 1. Set the View to evaluate as HTML
-2. Paste the [biom-map-static-view.txt](biom-map-static-view.txt) into the content area
+2. Paste the [biom-map-static-view.txt](../tree/master/biom-map-static-view.txt) into the content area
 
 ## Next Steps
 * [Add a Narrative View](Narrative-View-Component.md) to your Analysis
